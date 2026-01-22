@@ -1,7 +1,21 @@
-Single Request Results
+# API Abuse Detection in Digital Wallets Using Machine Learning
 
-No valid input provided
+This repository contains the implementation and experiments for an undergraduate thesis focused on detecting API abuse in digital wallet platforms using machine learning–based analysis of API access logs. The system applies supervised and unsupervised learning models to identify suspicious API behavior and presents results through an interactive dashboard.
 
-When I try to upload and analyze a file in batch processing
+## Project Summary
 
-Also, fix the script that generates different logs from the trained model so that it gives output in json and CSV which fullfills the requirements for batch processing. Also add a part in the dashboard so that the user can click a generate random log to generate a log instead of having to type out the whole thing.
+Digital wallet platforms rely heavily on APIs for core financial operations, making them vulnerable to abuse such as automation, credential misuse, and unauthorized access. This project explores a log-based, machine learning–driven detection approach designed as a decision-support system rather than an automated enforcement mechanism.
+
+
+## Key Components
+
+1. Synthetic API log generator
+2. Feature extraction from structured API logs
+3. Machine learning models:
+    - Random Forest
+    - XGBoost
+    - Isolation Forest
+4. Web-based dashboard for:
+    - Single request analysis
+    - Batch CSV log analysisRisk
+    - Risk visualization (Low / Medium / High)
