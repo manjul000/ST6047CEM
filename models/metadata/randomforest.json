@@ -1,0 +1,39 @@
+{
+  "model": "RandomForestClassifier",
+  "trained_at": "2026-01-18T15:56:41.551858",
+  "features": [
+    "is_GET",
+    "is_POST",
+    "is_PUT",
+    "is_DELETE",
+    "status_code",
+    "is_2xx",
+    "is_4xx",
+    "is_5xx",
+    "response_time",
+    "is_fast",
+    "is_slow",
+    "is_very_slow",
+    "endpoint_length",
+    "endpoint_depth",
+    "has_query_params",
+    "has_ids",
+    "is_sensitive_endpoint",
+    "hour_of_day",
+    "is_business_hours",
+    "ip_private"
+  ],
+  "n_features": 20,
+  "n_estimators": 200,
+  "test_size": 0.25,
+  "attack_rate": 0.083,
+  "metrics": {
+    "accuracy": 0.976,
+    "precision": 0.8266666666666667,
+    "recall": 0.8985507246376812,
+    "f1": 0.8611111111111112,
+    "roc_auc": 0.9908290512397531,
+    "cv_roc_auc_mean": 0.9917251035736208,
+    "cv_roc_auc_std": 0.0007814813028506369
+  }
+}

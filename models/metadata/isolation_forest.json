@@ -1,0 +1,29 @@
+{
+  "model": "IsolationForest",
+  "trained_at": "2026-01-18T18:48:53.663406",
+  "features": [
+    "is_GET",
+    "is_POST",
+    "is_PUT",
+    "is_DELETE",
+    "status_code",
+    "is_2xx",
+    "is_4xx",
+    "is_5xx",
+    "response_time",
+    "is_fast",
+    "is_slow",
+    "is_very_slow",
+    "endpoint_length",
+    "endpoint_depth",
+    "has_query_params",
+    "has_ids",
+    "is_sensitive_endpoint",
+    "hour_of_day",
+    "is_business_hours",
+    "ip_private"
+  ],
+  "n_features": 20,
+  "contamination": 0.1,
+  "roc_auc_against_labels": 0.8824377553835846
+}

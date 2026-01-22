@@ -1,0 +1,2002 @@
+[
+  {
+    "method": "GET",
+    "endpoint": "/api/user/balance",
+    "status_code": 200,
+    "response_time": 2.24,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-18T15:51:19.206659",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208385"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/user/profile",
+    "status_code": 200,
+    "response_time": 1.57,
+    "ip_address": "10.0.0.5",
+    "timestamp": "2026-01-18T15:18:19.208404",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208414"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/transactions",
+    "status_code": 201,
+    "response_time": 0.12,
+    "ip_address": "192.168.1.10",
+    "timestamp": "2026-01-18T10:38:19.208422",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208426"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/transactions",
+    "status_code": 200,
+    "response_time": 1.2,
+    "ip_address": "172.16.0.3",
+    "timestamp": "2026-01-18T22:43:19.208431",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208435"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/user/profile",
+    "status_code": 401,
+    "response_time": 1.2,
+    "ip_address": "1.1.1.1",
+    "timestamp": "2026-01-19T00:27:19.208440",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208443"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/user/profile",
+    "status_code": 200,
+    "response_time": 0.76,
+    "ip_address": "172.16.0.3",
+    "timestamp": "2026-01-19T07:44:19.208448",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208451"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/transactions/history",
+    "status_code": 200,
+    "response_time": 1.16,
+    "ip_address": "172.16.0.3",
+    "timestamp": "2026-01-18T22:20:19.208455",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208458"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/user/profile",
+    "status_code": 200,
+    "response_time": 0.6,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-19T02:06:19.208465",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208468"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/user/balance",
+    "status_code": 200,
+    "response_time": 2.54,
+    "ip_address": "10.0.0.5",
+    "timestamp": "2026-01-19T02:38:19.208472",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208475"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/user/profile",
+    "status_code": 200,
+    "response_time": 2.83,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-18T23:43:19.208479",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208482"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/transactions/history",
+    "status_code": 200,
+    "response_time": 0.5,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-18T15:18:19.208485",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208488"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/user/password",
+    "status_code": 200,
+    "response_time": 2.99,
+    "ip_address": "192.168.1.10",
+    "timestamp": "2026-01-18T17:04:19.208491",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208495"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/admin/config",
+    "status_code": 200,
+    "response_time": 2.4,
+    "ip_address": "8.8.8.8",
+    "timestamp": "2026-01-18T14:06:19.208498",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208503"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/transactions/history",
+    "status_code": 200,
+    "response_time": 2.92,
+    "ip_address": "10.0.0.5",
+    "timestamp": "2026-01-18T11:14:19.208507",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208510"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/transactions",
+    "status_code": 200,
+    "response_time": 1.36,
+    "ip_address": "8.8.8.8",
+    "timestamp": "2026-01-19T10:21:19.208514",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208517"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/admin/config",
+    "status_code": 200,
+    "response_time": 0.41,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-19T00:16:19.208520",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208523"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/user/balance",
+    "status_code": 200,
+    "response_time": 2.36,
+    "ip_address": "1.1.1.1",
+    "timestamp": "2026-01-19T10:26:19.208526",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208530"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/transactions",
+    "status_code": 204,
+    "response_time": 2.51,
+    "ip_address": "172.16.0.3",
+    "timestamp": "2026-01-19T02:17:19.208533",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208536"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/transactions/history",
+    "status_code": 201,
+    "response_time": 2.94,
+    "ip_address": "1.1.1.1",
+    "timestamp": "2026-01-19T06:10:19.208540",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208543"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/admin/config",
+    "status_code": 200,
+    "response_time": 2.63,
+    "ip_address": "8.8.8.8",
+    "timestamp": "2026-01-19T03:14:19.208546",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208549"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/transactions/history",
+    "status_code": 401,
+    "response_time": 1.98,
+    "ip_address": "8.8.8.8",
+    "timestamp": "2026-01-18T16:48:19.208555",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208558"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/transactions",
+    "status_code": 200,
+    "response_time": 1.71,
+    "ip_address": "1.1.1.1",
+    "timestamp": "2026-01-19T02:56:19.208562",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208565"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/user/profile",
+    "status_code": 204,
+    "response_time": 0.31,
+    "ip_address": "192.168.1.10",
+    "timestamp": "2026-01-19T00:57:19.208568",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208573"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/transactions/history",
+    "status_code": 200,
+    "response_time": 1.47,
+    "ip_address": "8.8.8.8",
+    "timestamp": "2026-01-19T03:58:19.208576",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208579"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/transactions/history",
+    "status_code": 200,
+    "response_time": 2.21,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-18T12:09:19.208583",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208585"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/transactions",
+    "status_code": 201,
+    "response_time": 0.42,
+    "ip_address": "192.168.1.10",
+    "timestamp": "2026-01-19T03:58:19.208589",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208591"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/transactions",
+    "status_code": 200,
+    "response_time": 2.64,
+    "ip_address": "10.0.0.5",
+    "timestamp": "2026-01-18T19:20:19.208595",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208598"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/user/profile",
+    "status_code": 401,
+    "response_time": 2.79,
+    "ip_address": "192.168.1.10",
+    "timestamp": "2026-01-19T04:47:19.208602",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208604"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/transactions/history",
+    "status_code": 400,
+    "response_time": 0.58,
+    "ip_address": "10.0.0.5",
+    "timestamp": "2026-01-18T21:08:19.208608",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208611"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/transactions/history",
+    "status_code": 200,
+    "response_time": 0.96,
+    "ip_address": "10.0.0.5",
+    "timestamp": "2026-01-18T14:41:19.208614",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208617"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/user/profile",
+    "status_code": 200,
+    "response_time": 1.48,
+    "ip_address": "1.1.1.1",
+    "timestamp": "2026-01-19T05:05:19.208620",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208623"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/admin/login",
+    "status_code": 200,
+    "response_time": 2.06,
+    "ip_address": "192.168.1.10",
+    "timestamp": "2026-01-18T20:41:19.208626",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208629"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/user/profile",
+    "status_code": 200,
+    "response_time": 1.32,
+    "ip_address": "1.1.1.1",
+    "timestamp": "2026-01-18T15:10:19.208632",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208637"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/transactions",
+    "status_code": 200,
+    "response_time": 1.25,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-18T12:26:19.208640",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208643"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/admin/login",
+    "status_code": 200,
+    "response_time": 1.9,
+    "ip_address": "1.1.1.1",
+    "timestamp": "2026-01-19T07:03:19.208646",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208649"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/user/balance",
+    "status_code": 400,
+    "response_time": 2.65,
+    "ip_address": "192.168.1.10",
+    "timestamp": "2026-01-18T21:51:19.208652",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208655"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/transactions",
+    "status_code": 200,
+    "response_time": 2.96,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-18T16:24:19.208658",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208661"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/admin/login",
+    "status_code": 400,
+    "response_time": 0.49,
+    "ip_address": "10.0.0.5",
+    "timestamp": "2026-01-19T06:48:19.208665",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208668"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/user/balance",
+    "status_code": 200,
+    "response_time": 0.69,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-19T01:27:19.208671",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208674"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/admin/login",
+    "status_code": 200,
+    "response_time": 1.33,
+    "ip_address": "172.16.0.3",
+    "timestamp": "2026-01-19T08:57:19.208677",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208680"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/transactions",
+    "status_code": 200,
+    "response_time": 1.38,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-18T19:52:19.208683",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208686"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/user/balance",
+    "status_code": 200,
+    "response_time": 2.52,
+    "ip_address": "1.1.1.1",
+    "timestamp": "2026-01-18T15:36:19.208689",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208692"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/transactions",
+    "status_code": 204,
+    "response_time": 2.41,
+    "ip_address": "10.0.0.5",
+    "timestamp": "2026-01-18T22:15:19.208696",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208698"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/transactions",
+    "status_code": 201,
+    "response_time": 2.66,
+    "ip_address": "8.8.8.8",
+    "timestamp": "2026-01-18T13:16:19.208702",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208705"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/admin/config",
+    "status_code": 204,
+    "response_time": 0.17,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-18T23:07:19.208708",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208711"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/user/balance",
+    "status_code": 200,
+    "response_time": 2.38,
+    "ip_address": "10.0.0.5",
+    "timestamp": "2026-01-18T21:24:19.208715",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208718"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/transactions/history",
+    "status_code": 200,
+    "response_time": 2.48,
+    "ip_address": "192.168.1.10",
+    "timestamp": "2026-01-19T02:51:19.208723",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208726"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/transactions",
+    "status_code": 204,
+    "response_time": 2.9,
+    "ip_address": "172.16.0.3",
+    "timestamp": "2026-01-18T22:28:19.208730",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208732"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/transactions",
+    "status_code": 400,
+    "response_time": 0.43,
+    "ip_address": "172.16.0.3",
+    "timestamp": "2026-01-19T04:22:19.208743",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208746"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/transactions/history",
+    "status_code": 200,
+    "response_time": 2.38,
+    "ip_address": "8.8.8.8",
+    "timestamp": "2026-01-18T13:46:19.208750",
+    "scenario": "normal",
+    "generated_at": "2026-01-19T04:42:19.208753"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/user/balance",
+    "status_code": 200,
+    "response_time": 2.16,
+    "ip_address": "10.0.0.5",
+    "timestamp": "2026-01-18T16:43:19.208757",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.208760"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/user/profile",
+    "status_code": 400,
+    "response_time": 2.77,
+    "ip_address": "1.1.1.1",
+    "timestamp": "2026-01-18T23:45:19.208764",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.208769"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/transactions",
+    "status_code": 403,
+    "response_time": 4.4,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-18T20:43:19.208775",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.208778"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/user/password",
+    "status_code": 403,
+    "response_time": 5.89,
+    "ip_address": "192.168.1.10",
+    "timestamp": "2026-01-18T15:02:19.208783",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.208786"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/admin/config",
+    "status_code": 401,
+    "response_time": 3.85,
+    "ip_address": "172.16.0.3",
+    "timestamp": "2026-01-18T23:28:19.208790",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.208795"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/transactions/history",
+    "status_code": 404,
+    "response_time": 6.25,
+    "ip_address": "172.16.0.3",
+    "timestamp": "2026-01-19T04:40:19.208799",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.208802"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/auth/token",
+    "status_code": 200,
+    "response_time": 6.2,
+    "ip_address": "1.1.1.1",
+    "timestamp": "2026-01-18T11:30:19.208805",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.208808"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/admin/login",
+    "status_code": 401,
+    "response_time": 3.19,
+    "ip_address": "8.8.8.8",
+    "timestamp": "2026-01-18T18:55:19.208812",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.208815"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/transactions/history",
+    "status_code": 403,
+    "response_time": 1.74,
+    "ip_address": "172.16.0.3",
+    "timestamp": "2026-01-18T10:59:19.208819",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.208821"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/user/balance",
+    "status_code": 401,
+    "response_time": 6.24,
+    "ip_address": "192.168.1.10",
+    "timestamp": "2026-01-18T18:36:19.208825",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.208828"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/user/profile",
+    "status_code": 403,
+    "response_time": 5.25,
+    "ip_address": "172.16.0.3",
+    "timestamp": "2026-01-18T16:20:19.208831",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.208834"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/user/password",
+    "status_code": 200,
+    "response_time": 2.19,
+    "ip_address": "1.1.1.1",
+    "timestamp": "2026-01-18T19:54:19.208838",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.208840"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/user/password",
+    "status_code": 200,
+    "response_time": 2.28,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-19T01:00:19.208844",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.208847"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/transactions",
+    "status_code": 200,
+    "response_time": 2.17,
+    "ip_address": "192.168.1.10",
+    "timestamp": "2026-01-19T01:11:19.208850",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.208853"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/admin/config",
+    "status_code": 401,
+    "response_time": 1.16,
+    "ip_address": "1.1.1.1",
+    "timestamp": "2026-01-19T08:16:19.208856",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.208859"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/user/password",
+    "status_code": 200,
+    "response_time": 5.45,
+    "ip_address": "10.0.0.5",
+    "timestamp": "2026-01-18T14:31:19.208863",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.208866"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/user/password",
+    "status_code": 200,
+    "response_time": 2.83,
+    "ip_address": "172.16.0.3",
+    "timestamp": "2026-01-18T21:09:19.208869",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.208872"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/user/balance",
+    "status_code": 200,
+    "response_time": 0.89,
+    "ip_address": "8.8.8.8",
+    "timestamp": "2026-01-19T09:28:19.208875",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.208878"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/transactions/history",
+    "status_code": 500,
+    "response_time": 6.38,
+    "ip_address": "192.168.1.10",
+    "timestamp": "2026-01-19T09:32:19.208882",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.208885"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/transactions/history",
+    "status_code": 200,
+    "response_time": 1.44,
+    "ip_address": "10.0.0.5",
+    "timestamp": "2026-01-19T01:35:19.208888",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.208891"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/auth/token",
+    "status_code": 404,
+    "response_time": 2.59,
+    "ip_address": "10.0.0.5",
+    "timestamp": "2026-01-19T01:51:19.208894",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.208897"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/user/profile",
+    "status_code": 401,
+    "response_time": 1.11,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-19T08:07:19.208903",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.208909"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/user/balance",
+    "status_code": 200,
+    "response_time": 0.16,
+    "ip_address": "192.168.1.10",
+    "timestamp": "2026-01-19T02:19:19.208912",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.208915"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/admin/config",
+    "status_code": 403,
+    "response_time": 1.81,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-19T04:44:19.208919",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.208921"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/user/balance",
+    "status_code": 500,
+    "response_time": 0.88,
+    "ip_address": "8.8.8.8",
+    "timestamp": "2026-01-18T23:49:19.208925",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.208928"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/admin/config",
+    "status_code": 200,
+    "response_time": 4.55,
+    "ip_address": "172.16.0.3",
+    "timestamp": "2026-01-19T02:10:19.208933",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.208936"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/user/profile",
+    "status_code": 404,
+    "response_time": 3.77,
+    "ip_address": "8.8.8.8",
+    "timestamp": "2026-01-18T22:36:19.208943",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.208949"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/auth/token",
+    "status_code": 200,
+    "response_time": 2.85,
+    "ip_address": "10.0.0.5",
+    "timestamp": "2026-01-19T06:51:19.208957",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.208964"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/transactions/history",
+    "status_code": 404,
+    "response_time": 2.94,
+    "ip_address": "172.16.0.3",
+    "timestamp": "2026-01-18T16:39:19.208968",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.208971"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/transactions/history",
+    "status_code": 200,
+    "response_time": 2.49,
+    "ip_address": "1.1.1.1",
+    "timestamp": "2026-01-19T01:18:19.208975",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.208978"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/user/profile",
+    "status_code": 401,
+    "response_time": 3.04,
+    "ip_address": "10.0.0.5",
+    "timestamp": "2026-01-18T15:00:19.208981",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.208984"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/user/password",
+    "status_code": 404,
+    "response_time": 1.35,
+    "ip_address": "1.1.1.1",
+    "timestamp": "2026-01-18T22:21:19.208988",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.208991"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/transactions",
+    "status_code": 200,
+    "response_time": 1.6,
+    "ip_address": "192.168.1.10",
+    "timestamp": "2026-01-19T07:32:19.208994",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.208997"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/admin/config",
+    "status_code": 403,
+    "response_time": 4.27,
+    "ip_address": "10.0.0.5",
+    "timestamp": "2026-01-18T19:10:19.209001",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.209003"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/transactions/history",
+    "status_code": 200,
+    "response_time": 0.99,
+    "ip_address": "1.1.1.1",
+    "timestamp": "2026-01-18T21:52:19.209007",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.209009"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/auth/token",
+    "status_code": 401,
+    "response_time": 3.06,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-19T01:53:19.209013",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.209016"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/admin/config",
+    "status_code": 401,
+    "response_time": 4.85,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-18T14:20:19.209019",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.209023"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/admin/config",
+    "status_code": 200,
+    "response_time": 1.15,
+    "ip_address": "172.16.0.3",
+    "timestamp": "2026-01-19T09:59:19.209026",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.209029"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/user/profile",
+    "status_code": 200,
+    "response_time": 2.12,
+    "ip_address": "192.168.1.10",
+    "timestamp": "2026-01-18T12:41:19.209032",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.209035"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/user/profile",
+    "status_code": 200,
+    "response_time": 1.46,
+    "ip_address": "8.8.8.8",
+    "timestamp": "2026-01-18T22:50:19.209038",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.209041"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/user/password",
+    "status_code": 200,
+    "response_time": 0.61,
+    "ip_address": "10.0.0.5",
+    "timestamp": "2026-01-19T07:56:19.209044",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.209050"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/auth/token",
+    "status_code": 200,
+    "response_time": 1.76,
+    "ip_address": "192.168.1.10",
+    "timestamp": "2026-01-18T20:15:19.209053",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.209056"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/transactions/history",
+    "status_code": 403,
+    "response_time": 2.99,
+    "ip_address": "192.168.1.10",
+    "timestamp": "2026-01-18T19:49:19.209060",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.209063"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/user/profile",
+    "status_code": 500,
+    "response_time": 1.51,
+    "ip_address": "1.1.1.1",
+    "timestamp": "2026-01-19T01:26:19.209066",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.209069"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/admin/login",
+    "status_code": 401,
+    "response_time": 2.77,
+    "ip_address": "172.16.0.3",
+    "timestamp": "2026-01-18T14:11:19.209072",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.209075"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/auth/token",
+    "status_code": 404,
+    "response_time": 3.06,
+    "ip_address": "172.16.0.3",
+    "timestamp": "2026-01-19T02:29:19.209078",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.209081"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/user/balance",
+    "status_code": 200,
+    "response_time": 2.73,
+    "ip_address": "192.168.1.10",
+    "timestamp": "2026-01-19T08:01:19.209086",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.209089"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/auth/token",
+    "status_code": 401,
+    "response_time": 3.15,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-18T10:34:19.209093",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.209095"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/user/password",
+    "status_code": 401,
+    "response_time": 3.97,
+    "ip_address": "10.0.0.5",
+    "timestamp": "2026-01-18T23:27:19.209099",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.209101"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/admin/login",
+    "status_code": 500,
+    "response_time": 4.44,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-18T14:47:19.209105",
+    "scenario": "credential_stuffing",
+    "generated_at": "2026-01-19T04:42:19.209107"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/user/password",
+    "status_code": 500,
+    "response_time": 1.34,
+    "ip_address": "192.168.1.10",
+    "timestamp": "2026-01-18T19:35:19.209111",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209114"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/user/password",
+    "status_code": 200,
+    "response_time": 1.07,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-19T06:53:19.209117",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209120"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/transactions/history",
+    "status_code": 200,
+    "response_time": 2.84,
+    "ip_address": "1.1.1.1",
+    "timestamp": "2026-01-19T09:12:19.209123",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209126"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/user/profile",
+    "status_code": 401,
+    "response_time": 1.27,
+    "ip_address": "1.1.1.1",
+    "timestamp": "2026-01-19T10:25:19.209129",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209132"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/user/balance",
+    "status_code": 200,
+    "response_time": 1.91,
+    "ip_address": "8.8.8.8",
+    "timestamp": "2026-01-18T13:07:19.209135",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209138"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/user/balance",
+    "status_code": 400,
+    "response_time": 1.37,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-18T17:55:19.209141",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209144"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/transactions",
+    "status_code": 403,
+    "response_time": 3.68,
+    "ip_address": "8.8.8.8",
+    "timestamp": "2026-01-19T02:47:19.209147",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209150"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/user/profile",
+    "status_code": 200,
+    "response_time": 0.55,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-19T00:30:19.209153",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209156"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/transactions/history",
+    "status_code": 401,
+    "response_time": 0.81,
+    "ip_address": "1.1.1.1",
+    "timestamp": "2026-01-19T05:31:19.209159",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209162"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/auth/token",
+    "status_code": 201,
+    "response_time": 2.58,
+    "ip_address": "172.16.0.3",
+    "timestamp": "2026-01-18T17:08:19.209165",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209168"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/auth/token",
+    "status_code": 404,
+    "response_time": 3.85,
+    "ip_address": "172.16.0.3",
+    "timestamp": "2026-01-18T17:45:19.209171",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209176"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/transactions",
+    "status_code": 200,
+    "response_time": 2.31,
+    "ip_address": "8.8.8.8",
+    "timestamp": "2026-01-18T18:55:19.209179",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209182"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/admin/config",
+    "status_code": 200,
+    "response_time": 0.78,
+    "ip_address": "8.8.8.8",
+    "timestamp": "2026-01-19T08:58:19.209185",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209188"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/transactions/history",
+    "status_code": 200,
+    "response_time": 2.02,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-19T05:16:19.209191",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209195"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/transactions",
+    "status_code": 204,
+    "response_time": 2.64,
+    "ip_address": "8.8.8.8",
+    "timestamp": "2026-01-19T07:03:19.209200",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209203"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/user/balance",
+    "status_code": 200,
+    "response_time": 2.0,
+    "ip_address": "192.168.1.10",
+    "timestamp": "2026-01-19T07:54:19.209207",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209210"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/transactions/history",
+    "status_code": 200,
+    "response_time": 2.57,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-18T16:15:19.209213",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209216"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/transactions/history",
+    "status_code": 204,
+    "response_time": 0.2,
+    "ip_address": "10.0.0.5",
+    "timestamp": "2026-01-19T02:27:19.209219",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209222"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/admin/login",
+    "status_code": 200,
+    "response_time": 0.39,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-19T07:02:19.209225",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209228"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/admin/login",
+    "status_code": 200,
+    "response_time": 0.26,
+    "ip_address": "172.16.0.3",
+    "timestamp": "2026-01-18T21:40:19.209231",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209234"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/user/balance",
+    "status_code": 200,
+    "response_time": 0.33,
+    "ip_address": "8.8.8.8",
+    "timestamp": "2026-01-18T13:18:19.209238",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209241"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/admin/config",
+    "status_code": 200,
+    "response_time": 1.95,
+    "ip_address": "8.8.8.8",
+    "timestamp": "2026-01-19T01:45:19.209244",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209247"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/admin/config",
+    "status_code": 200,
+    "response_time": 2.84,
+    "ip_address": "1.1.1.1",
+    "timestamp": "2026-01-19T00:15:19.209253",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209256"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/transactions/history",
+    "status_code": 201,
+    "response_time": 0.68,
+    "ip_address": "8.8.8.8",
+    "timestamp": "2026-01-18T17:58:19.209259",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209262"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/auth/token",
+    "status_code": 500,
+    "response_time": 2.06,
+    "ip_address": "172.16.0.3",
+    "timestamp": "2026-01-18T20:57:19.209265",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209268"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/transactions/history",
+    "status_code": 404,
+    "response_time": 5.89,
+    "ip_address": "1.1.1.1",
+    "timestamp": "2026-01-18T13:44:19.209272",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209274"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/transactions",
+    "status_code": 200,
+    "response_time": 2.19,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-18T11:13:19.209278",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209280"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/admin/login",
+    "status_code": 200,
+    "response_time": 1.38,
+    "ip_address": "1.1.1.1",
+    "timestamp": "2026-01-18T22:00:19.209283",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209286"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/auth/token",
+    "status_code": 200,
+    "response_time": 0.61,
+    "ip_address": "192.168.1.10",
+    "timestamp": "2026-01-18T16:03:19.209289",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209292"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/transactions",
+    "status_code": 201,
+    "response_time": 0.85,
+    "ip_address": "8.8.8.8",
+    "timestamp": "2026-01-19T00:23:19.209296",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209301"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/transactions/history",
+    "status_code": 401,
+    "response_time": 0.51,
+    "ip_address": "192.168.1.10",
+    "timestamp": "2026-01-18T11:22:19.209304",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209307"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/auth/token",
+    "status_code": 200,
+    "response_time": 1.24,
+    "ip_address": "172.16.0.3",
+    "timestamp": "2026-01-18T16:09:19.209311",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209314"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/transactions",
+    "status_code": 403,
+    "response_time": 5.38,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-19T06:46:19.209317",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209320"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/transactions",
+    "status_code": 400,
+    "response_time": 0.74,
+    "ip_address": "10.0.0.5",
+    "timestamp": "2026-01-18T12:46:19.209323",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209326"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/user/profile",
+    "status_code": 200,
+    "response_time": 2.84,
+    "ip_address": "172.16.0.3",
+    "timestamp": "2026-01-18T17:39:19.209329",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209332"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/user/balance",
+    "status_code": 401,
+    "response_time": 2.54,
+    "ip_address": "172.16.0.3",
+    "timestamp": "2026-01-18T10:41:19.209336",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209338"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/user/balance",
+    "status_code": 204,
+    "response_time": 2.0,
+    "ip_address": "8.8.8.8",
+    "timestamp": "2026-01-18T13:27:19.209342",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209344"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/transactions",
+    "status_code": 200,
+    "response_time": 1.39,
+    "ip_address": "192.168.1.10",
+    "timestamp": "2026-01-18T22:05:19.209347",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209350"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/auth/token",
+    "status_code": 200,
+    "response_time": 1.94,
+    "ip_address": "8.8.8.8",
+    "timestamp": "2026-01-18T18:56:19.209354",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209356"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/user/profile",
+    "status_code": 200,
+    "response_time": 2.3,
+    "ip_address": "1.1.1.1",
+    "timestamp": "2026-01-18T15:11:19.209360",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209363"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/admin/config",
+    "status_code": 401,
+    "response_time": 1.13,
+    "ip_address": "192.168.1.10",
+    "timestamp": "2026-01-19T10:22:19.209366",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209369"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/transactions",
+    "status_code": 404,
+    "response_time": 0.89,
+    "ip_address": "8.8.8.8",
+    "timestamp": "2026-01-19T05:58:19.209372",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209375"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/admin/login",
+    "status_code": 401,
+    "response_time": 0.53,
+    "ip_address": "172.16.0.3",
+    "timestamp": "2026-01-18T20:05:19.209378",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209381"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/transactions",
+    "status_code": 200,
+    "response_time": 0.42,
+    "ip_address": "1.1.1.1",
+    "timestamp": "2026-01-19T02:54:19.209384",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209387"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/transactions",
+    "status_code": 200,
+    "response_time": 2.9,
+    "ip_address": "10.0.0.5",
+    "timestamp": "2026-01-18T18:07:19.209390",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209393"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/transactions/history",
+    "status_code": 200,
+    "response_time": 1.39,
+    "ip_address": "10.0.0.5",
+    "timestamp": "2026-01-18T23:28:19.209396",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209399"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/transactions",
+    "status_code": 200,
+    "response_time": 1.83,
+    "ip_address": "172.16.0.3",
+    "timestamp": "2026-01-18T18:58:19.209402",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209405"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/user/profile",
+    "status_code": 204,
+    "response_time": 1.99,
+    "ip_address": "1.1.1.1",
+    "timestamp": "2026-01-19T03:07:19.209408",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209411"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/transactions/history",
+    "status_code": 200,
+    "response_time": 2.22,
+    "ip_address": "172.16.0.3",
+    "timestamp": "2026-01-18T19:53:19.209417",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209419"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/user/balance",
+    "status_code": 200,
+    "response_time": 1.48,
+    "ip_address": "10.0.0.5",
+    "timestamp": "2026-01-19T07:33:19.209423",
+    "scenario": "mixed",
+    "generated_at": "2026-01-19T04:42:19.209428"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/transactions",
+    "status_code": 404,
+    "response_time": 3.71,
+    "ip_address": "192.168.1.10",
+    "timestamp": "2026-01-18T15:17:19.209431",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209434"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/user/password",
+    "status_code": 404,
+    "response_time": 4.74,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-18T13:58:19.209438",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209441"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/admin/config",
+    "status_code": 401,
+    "response_time": 3.24,
+    "ip_address": "8.8.8.8",
+    "timestamp": "2026-01-18T22:30:19.209444",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209447"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/auth/token",
+    "status_code": 403,
+    "response_time": 5.29,
+    "ip_address": "192.168.1.10",
+    "timestamp": "2026-01-18T13:14:19.209450",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209453"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/transactions",
+    "status_code": 200,
+    "response_time": 1.92,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-18T22:52:19.209456",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209459"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/transactions/history",
+    "status_code": 200,
+    "response_time": 4.87,
+    "ip_address": "8.8.8.8",
+    "timestamp": "2026-01-19T07:20:19.209462",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209465"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/user/password",
+    "status_code": 401,
+    "response_time": 2.53,
+    "ip_address": "172.16.0.3",
+    "timestamp": "2026-01-18T23:23:19.209468",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209471"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/user/balance",
+    "status_code": 401,
+    "response_time": 4.09,
+    "ip_address": "172.16.0.3",
+    "timestamp": "2026-01-19T07:40:19.209474",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209477"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/user/password",
+    "status_code": 401,
+    "response_time": 1.56,
+    "ip_address": "192.168.1.10",
+    "timestamp": "2026-01-19T06:34:19.209480",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209483"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/user/password",
+    "status_code": 403,
+    "response_time": 2.14,
+    "ip_address": "1.1.1.1",
+    "timestamp": "2026-01-18T20:58:19.209486",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209489"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/transactions",
+    "status_code": 400,
+    "response_time": 2.33,
+    "ip_address": "172.16.0.3",
+    "timestamp": "2026-01-19T00:35:19.209492",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209495"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/user/password",
+    "status_code": 401,
+    "response_time": 2.6,
+    "ip_address": "172.16.0.3",
+    "timestamp": "2026-01-19T02:36:19.209498",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209501"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/admin/login",
+    "status_code": 401,
+    "response_time": 3.1,
+    "ip_address": "8.8.8.8",
+    "timestamp": "2026-01-18T23:46:19.209504",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209507"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/transactions/history",
+    "status_code": 401,
+    "response_time": 2.75,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-19T04:36:19.209510",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209513"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/transactions",
+    "status_code": 200,
+    "response_time": 5.52,
+    "ip_address": "1.1.1.1",
+    "timestamp": "2026-01-18T19:35:19.209516",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209519"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/auth/token",
+    "status_code": 404,
+    "response_time": 1.6,
+    "ip_address": "1.1.1.1",
+    "timestamp": "2026-01-19T07:51:19.209522",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209525"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/admin/config",
+    "status_code": 500,
+    "response_time": 2.4,
+    "ip_address": "172.16.0.3",
+    "timestamp": "2026-01-18T12:26:19.209528",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209531"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/auth/token",
+    "status_code": 401,
+    "response_time": 4.0,
+    "ip_address": "172.16.0.3",
+    "timestamp": "2026-01-19T07:53:19.209534",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209537"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/user/password",
+    "status_code": 403,
+    "response_time": 5.76,
+    "ip_address": "172.16.0.3",
+    "timestamp": "2026-01-18T12:46:19.209540",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209545"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/auth/token",
+    "status_code": 200,
+    "response_time": 0.3,
+    "ip_address": "8.8.8.8",
+    "timestamp": "2026-01-18T12:54:19.209548",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209551"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/auth/token",
+    "status_code": 403,
+    "response_time": 2.16,
+    "ip_address": "10.0.0.5",
+    "timestamp": "2026-01-19T09:10:19.209554",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209557"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/admin/login",
+    "status_code": 403,
+    "response_time": 3.39,
+    "ip_address": "10.0.0.5",
+    "timestamp": "2026-01-18T14:39:19.209560",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209563"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/admin/config",
+    "status_code": 401,
+    "response_time": 3.2,
+    "ip_address": "1.1.1.1",
+    "timestamp": "2026-01-19T08:21:19.209566",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209569"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/user/profile",
+    "status_code": 403,
+    "response_time": 1.29,
+    "ip_address": "1.1.1.1",
+    "timestamp": "2026-01-18T19:31:19.209575",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209578"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/transactions",
+    "status_code": 200,
+    "response_time": 2.35,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-18T14:03:19.209582",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209584"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/admin/login",
+    "status_code": 403,
+    "response_time": 2.64,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-18T12:03:19.209588",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209591"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/user/balance",
+    "status_code": 400,
+    "response_time": 1.0,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-18T10:37:19.209594",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209597"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/admin/login",
+    "status_code": 401,
+    "response_time": 2.57,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-19T06:06:19.209602",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209605"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/transactions/history",
+    "status_code": 403,
+    "response_time": 0.31,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-19T04:18:19.209609",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209611"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/user/password",
+    "status_code": 200,
+    "response_time": 3.0,
+    "ip_address": "192.168.1.10",
+    "timestamp": "2026-01-19T07:49:19.209615",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209618"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/admin/login",
+    "status_code": 403,
+    "response_time": 5.72,
+    "ip_address": "192.168.1.10",
+    "timestamp": "2026-01-19T05:59:19.209621",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209624"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/admin/config",
+    "status_code": 404,
+    "response_time": 0.48,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-18T11:22:19.209627",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209630"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/transactions/history",
+    "status_code": 401,
+    "response_time": 1.71,
+    "ip_address": "10.0.0.5",
+    "timestamp": "2026-01-19T03:50:19.209633",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209636"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/auth/token",
+    "status_code": 404,
+    "response_time": 3.37,
+    "ip_address": "10.0.0.5",
+    "timestamp": "2026-01-19T04:56:19.209639",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209642"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/user/profile",
+    "status_code": 403,
+    "response_time": 5.71,
+    "ip_address": "192.168.1.10",
+    "timestamp": "2026-01-19T06:57:19.209645",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209648"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/admin/config",
+    "status_code": 401,
+    "response_time": 5.9,
+    "ip_address": "1.1.1.1",
+    "timestamp": "2026-01-18T19:32:19.209652",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209655"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/transactions",
+    "status_code": 500,
+    "response_time": 2.81,
+    "ip_address": "10.0.0.5",
+    "timestamp": "2026-01-18T17:19:19.209658",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209660"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/transactions",
+    "status_code": 401,
+    "response_time": 2.21,
+    "ip_address": "8.8.8.8",
+    "timestamp": "2026-01-18T12:16:19.209664",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209666"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/auth/token",
+    "status_code": 500,
+    "response_time": 3.18,
+    "ip_address": "1.1.1.1",
+    "timestamp": "2026-01-18T18:27:19.209670",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209674"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/user/profile",
+    "status_code": 401,
+    "response_time": 5.46,
+    "ip_address": "192.168.1.10",
+    "timestamp": "2026-01-18T13:41:19.209678",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209681"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/user/balance",
+    "status_code": 401,
+    "response_time": 0.5,
+    "ip_address": "10.0.0.5",
+    "timestamp": "2026-01-18T12:39:19.209684",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209687"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/user/password",
+    "status_code": 403,
+    "response_time": 0.3,
+    "ip_address": "192.168.1.10",
+    "timestamp": "2026-01-18T14:50:19.209690",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209693"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/admin/login",
+    "status_code": 403,
+    "response_time": 1.72,
+    "ip_address": "10.0.0.5",
+    "timestamp": "2026-01-19T04:04:19.209696",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209698"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/auth/token",
+    "status_code": 200,
+    "response_time": 3.51,
+    "ip_address": "192.168.1.10",
+    "timestamp": "2026-01-18T17:08:19.209702",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209704"
+  },
+  {
+    "method": "DELETE",
+    "endpoint": "/api/user/profile",
+    "status_code": 403,
+    "response_time": 6.38,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-19T09:54:19.209708",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209710"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/admin/login",
+    "status_code": 404,
+    "response_time": 4.83,
+    "ip_address": "52.95.110.1",
+    "timestamp": "2026-01-19T05:54:19.209714",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209716"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/user/balance",
+    "status_code": 404,
+    "response_time": 4.51,
+    "ip_address": "172.16.0.3",
+    "timestamp": "2026-01-18T18:07:19.209720",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209722"
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/user/password",
+    "status_code": 200,
+    "response_time": 1.47,
+    "ip_address": "1.1.1.1",
+    "timestamp": "2026-01-19T09:02:19.209726",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209728"
+  },
+  {
+    "method": "PUT",
+    "endpoint": "/api/user/password",
+    "status_code": 401,
+    "response_time": 4.95,
+    "ip_address": "1.1.1.1",
+    "timestamp": "2026-01-19T00:42:19.209734",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209743"
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/transactions",
+    "status_code": 401,
+    "response_time": 5.24,
+    "ip_address": "10.0.0.5",
+    "timestamp": "2026-01-18T20:48:19.209747",
+    "scenario": "high_risk",
+    "generated_at": "2026-01-19T04:42:19.209750"
+  }
+]

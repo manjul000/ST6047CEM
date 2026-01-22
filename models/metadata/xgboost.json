@@ -1,0 +1,38 @@
+{
+  "model": "XGBoostClassifier",
+  "trained_at": "2026-01-18T18:47:37.118895",
+  "features": [
+    "is_GET",
+    "is_POST",
+    "is_PUT",
+    "is_DELETE",
+    "status_code",
+    "is_2xx",
+    "is_4xx",
+    "is_5xx",
+    "response_time",
+    "is_fast",
+    "is_slow",
+    "is_very_slow",
+    "endpoint_length",
+    "endpoint_depth",
+    "has_query_params",
+    "has_ids",
+    "is_sensitive_endpoint",
+    "hour_of_day",
+    "is_business_hours",
+    "ip_private"
+  ],
+  "n_features": 20,
+  "test_size": 0.25,
+  "attack_rate": 0.083,
+  "metrics": {
+    "accuracy": 0.9792,
+    "precision": 0.8326180257510729,
+    "recall": 0.9371980676328503,
+    "f1": 0.8818181818181818,
+    "roc_auc": 0.9921679296999268,
+    "cv_roc_auc_mean": 0.9921157988542589,
+    "cv_roc_auc_std": 0.0011980400358482172
+  }
+}

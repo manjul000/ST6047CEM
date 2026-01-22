@@ -1,0 +1,4 @@
+model,accuracy,precision,recall,f1,roc_auc,cv_roc_auc_mean,cv_roc_auc_std
+RandomForestClassifier,0.976,0.8267,0.8986,0.8611,0.9908,0.9917,0.0008
+XGBoostClassifier,0.9792,0.8326,0.9372,0.8818,0.9922,0.9921,0.0012
+IsolationForest,,,,,0.8824,,
